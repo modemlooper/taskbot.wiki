@@ -5,7 +5,7 @@ For each item in your batch it will do an ajax call to server and process the it
 // Function to add tasks
 
     taskbot_add_items( array(
-        'task' => 'task_id', // this is the id of the task. saved to each batch, used during recess hook
+        'task' => array( 'id' => 'task_id' ), // this is the id of the task. saved to each batch, used during recess hook
         'items' => array(), // the items to be processed. This would be something like array of user ids
         'data' => array(), // extra data to use during each item process.
     ) );
