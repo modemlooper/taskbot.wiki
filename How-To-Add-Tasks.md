@@ -20,7 +20,7 @@ For each item in your batch it will do an ajax call to server and process the it
     }
     add_action( 'taskbot_run_{task_id}', 'wp38282_process_item' ); 
 
-{task_id} should be the task from taskbot_add_items function args. TaskBot will hit this action for each item. You can use any code you want process the item.
+{task_id} should be the task['id'] from taskbot_add_items function args. TaskBot will hit this action for each item. You can use any code you want process the item.
 
 For example, you could add post ids as items and then process each post to delete comments that contain spam links.
 
