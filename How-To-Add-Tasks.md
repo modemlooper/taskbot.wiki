@@ -7,7 +7,6 @@
     ) );
 
 
-
 // Hook your item process to a dynamic action hook.
 
     function wp38282_process_item( $task_data ) {
@@ -15,4 +14,4 @@
     }
     add_action( 'taskbot_run_{task_id}', 'wp38282_process_item' ); 
 
-{task_id} should be the task from taskbot_add_items function args. TaskBot will hit this action for each item. You can any code you want process the item.
+{task_id} should be the task from taskbot_add_items function args. TaskBot will hit this action for each item. You can use code you want process the item.
