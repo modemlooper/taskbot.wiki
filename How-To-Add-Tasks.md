@@ -15,6 +15,8 @@ For each item in your batch it will do an ajax call to server and process the it
 
     function wp38282_process_item( $task_data ) {
 
+        // $task_data contains the task, (single) item, and data from taskbot_add_items
+
     }
     add_action( 'taskbot_run_{task_id}', 'wp38282_process_item' ); 
 
